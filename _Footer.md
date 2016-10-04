@@ -1,0 +1,1 @@
+This wiki page is licensed according to the netlabel_tools [source license](https://github.com/netlabel/netlabel_tools/blob/master/LICENSE).
